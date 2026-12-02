@@ -1,5 +1,12 @@
 # Changelog — BeautifulRestedXP (formerly EUI RestedXP Skin)
 
+## 0.11.14 (2026-12-02)
+
+- Dead or a ghost: the arrow points to your corpse (along ShortestPathForever's route when it leads, else straight)
+  instead of the guide's step. Before, nothing pointed to the body.
+- When your own journey ends (you arrive, or clear it), the route to the guide's step is planned again at once.
+  Before, the arrow switched to the step but no route was drawn until you pressed the switch button.
+
 ## 0.11.13 (2026-11-24)
 
 - "Hide in instances" is now off by default, so the guide window stays visible in dungeons and in combat. Existing
