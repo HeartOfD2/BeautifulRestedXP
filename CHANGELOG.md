@@ -1,5 +1,14 @@
 # Changelog — BeautifulRestedXP (formerly EUI RestedXP Skin)
 
+## 0.11.17 (2026-12-21)
+
+- ShortestPathForever 1.59: the walking route, its marks and the numbers on the world map take the accent colour again;
+  the blue of stretches under a roof (caves) stays.
+- ShortestPathForever's newer options are on our pages: line style, line on the world map and minimap, later stops, size
+  of the minimap trail, original map icons, compass without a journey, height of the journey tracker. "Remember your own
+  journey" is gone, ShortestPathForever always does that now.
+- Tested with RestedXP v4.11.46.
+
 ## 0.11.16 (2026-12-08)
 
 - Placement mode (`/brxp place`, or "Place windows" on the RestedXP › General page): placeholders for the item and
