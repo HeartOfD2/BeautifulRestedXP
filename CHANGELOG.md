@@ -1,5 +1,10 @@
 # Changelog — BeautifulRestedXP (formerly EUI RestedXP Skin)
 
+## 0.11.18 (2026-12-21)
+
+- Group window: long player names no longer run under the close button. The tabs share the row: the active name stays
+  whole, the others are shortened with "...".
+
 ## 0.11.17 (2026-12-21)
 
 - ShortestPathForever 1.59: the walking route, its marks and the numbers on the world map take the accent colour again;
