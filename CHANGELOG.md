@@ -1,5 +1,27 @@
 # Changelog — BeautifulRestedXP (formerly EUI RestedXP Skin)
 
+## 0.12.0 (2026-12-24)
+
+**Merry Christmas, and thank you for using BeautifulRestedXP!** Have a wonderful holiday season and happy adventures in
+Azeroth.
+
+- New navigation: one arrow for everything, always aimed at the next waypoint on the way. It follows the step of your
+  guide, the quest you track, your corpse or a pin on the map.
+- Target list under (or above) the arrow, also by key binding and `/bnav list`: places of the guide's step, tracked quests,
+  GearQuest hunts, DungeonJournal, Blackthornes Tradeskills and BeautifulUnitscan, each with its distance. "Automatic" gives
+  the lead back to the guide. The list can stay invisible until you point at it.
+- You choose who plans the way: ShortestPathForever, PathLab (new) or a straight line.
+- PathLab: the arrow counts down to the next corner, with the whole way and the time below; the marker in the world moves
+  from corner to corner. Its line can be drawn as dots, separately for the world map and the minimap.
+- Without Waypoint UI, the game's own marker shows the next waypoint in the world, with colour and size of your choice.
+- Options: everything is in our own window now, sorted by topic. The section in EllesmereUI's options is gone; accent,
+  font and language still follow EllesmereUI.
+- Group window: a list to pick the player instead of tabs, and the height always follows the steps.
+- ShortestPathForever and GearQuest: nothing is left on the screen of their arrows while ours leads.
+- Resetting the options reloads the interface reliably.
+- New icon.
+- New folder `BeautifulRestedXP_Navigation`: restart the game after the update.
+
 ## 0.11.18 (2026-12-21)
 
 - Group window: long player names no longer run under the close button. The tabs share the row: the active name stays

@@ -3,9 +3,10 @@
 <p align="center"><img src="docs/logo.png" alt="BeautifulRestedXP logo" width="160"></p>
 
 A skin for **World of Warcraft: Forever** (formerly *EUI RestedXP Skin*). It gives the RestedXP guide window a
-modern, flat look and adds an arrow that points along the route planned by ShortestPathForever. With EllesmereUI it
-follows EllesmereUI's accent colour and font live and its options sit in the EllesmereUI options window; without it
-the addon brings its own options window, themes, fonts and accent colours.
+modern, flat look and adds an arrow that always points at the next waypoint, along the route planned by
+ShortestPathForever or PathLab. It brings its
+own options window, themes, fonts and accent colours; with EllesmereUI it can follow EllesmereUI's accent colour and
+font live.
 
 > **Unofficial.** This addon is not affiliated with or endorsed by RestedXP or EllesmereUI.
 > RestedXP is required, EllesmereUI is optional; both are installed separately. No code, graphics or fonts from either
@@ -17,42 +18,41 @@ the addon brings its own options window, themes, fonts and accent colours.
 > installed BeautifulRestedXP steps back. BeautifulRestedXP (formerly EUI RestedXP Skin) stays here for everyone who only
 > wants the RestedXP skin.
 
-![guide window](docs/screenshots/01-guide-window.jpg)
+![guide window](docs/screenshots/01-guide-window.png)
 
-![options general](docs/screenshots/02-options-general.png)
+![target list](docs/screenshots/02-target-list.png)
 
-![options fonts](docs/screenshots/03-options-fonts.png)
+![dotted route](docs/screenshots/03-dotted-route.png)
 
-![options colors](docs/screenshots/04-options-colors.png)
+![arrow styles](docs/screenshots/04-arrow-styles.png)
 
-![options behavior](docs/screenshots/05-options-behavior.png)
+![arrow ring](docs/screenshots/05-arrow-ring.png)
 
-![options arrow](docs/screenshots/06-options-arrow.png)
+![arrow transport](docs/screenshots/06-arrow-transport.png)
 
-![options compass](docs/screenshots/07-options-compass.png)
+![options guide](docs/screenshots/07-options-guide.png)
 
-![options map](docs/screenshots/08-options-map.png)
+![options targets](docs/screenshots/08-options-targets.png)
 
-![arrow styles](docs/screenshots/09-arrow-styles.png)
+![options arrow](docs/screenshots/09-options-arrow.png)
 
-![options journey](docs/screenshots/10-options-journey.png)
+![themes](docs/screenshots/10-themes.png)
 
-![journey and compass](docs/screenshots/11-journey-and-compass.jpg)
-
-![themes](docs/screenshots/12-themes.png)
+![theme editor](docs/screenshots/11-theme-editor.png)
 
 ## Requirements
 
 | Addon | Needed | Download |
 |---|---|---|
 | RestedXP Guides | required | [CurseForge](https://www.curseforge.com/wow/addons/restedxp-guide) |
-| EllesmereUI | optional (look, accent and font follow it; options in its window) | [CurseForge](https://www.curseforge.com/wow/addons/ellesmereui) |
+| EllesmereUI | optional (look, accent and font follow it) | [CurseForge](https://www.curseforge.com/wow/addons/ellesmereui) |
 | ShortestPathForever | optional (route and transports for the arrow, Journey and compass skin) | [CurseForge](https://www.curseforge.com/wow/addons/shortest-path-forever) |
+| PathLab | optional (route and transports for the arrow; choose between the two in the options) | [CurseForge](https://www.curseforge.com/wow/addons/pathlab) |
 
 BeautifulRestedXP is the RestedXP part of **BeautifulSkins** (skins for Attune, RestedXP, GearQuest and more). If
 you have BeautifulSkins installed, you do not need this addon; with both installed, BeautifulRestedXP steps back.
 Settings of EUI RestedXP Skin are taken over on the first start. The package holds a small `EUI_RestedXP_Skin` folder that only carries them over; you may delete it afterwards.
-Without ShortestPathForever the arrow points in a straight line to the step target.
+Without ShortestPathForever and PathLab the arrow points in a straight line to the step target.
 
 ## Features
 
@@ -68,32 +68,37 @@ Without ShortestPathForever the arrow points in a straight line to the step targ
   tracker matches the EllesmereUI quest tracker (accent header with a thin line, its fonts and colours, a dark
   panel behind it, the current step in the accent colour); the compass gets accent ticks, centre mark and
   walking marks, the EllesmereUI font and the window colour behind the band.
-- **Target switch:** ShortestPathForever guides one journey at a time; one button, Shift-click on the arrow, key
-  bindings or `/brxp target` go back and forth between the guide's target and your own journey.
+- **Target list** under the arrow: every place of the guide's step, your tracked quests and the targets of other addons,
+  each with its distance. A click makes one lead, "Automatic" gives the lead back to the guide.
+- **Target switch:** one button, Shift-click on the arrow, key bindings or `/bnav target` go back and forth between the
+  guide's target and your own.
 - **Thirteen themes** with a gallery and a theme editor for your own themes (live contrast check, export and import).
 - Optional: hide the window in combat and/or in instances, block RestedXP's guide window v2.
 - English and German.
 
 ## Usage
 
-All settings are in the options window of BeautifulRestedXP (or, with EllesmereUI, in its options window, section
-**RestedXP**; switchable under General). Open them with `/brxp`, with a right-click on the cog in the guide header,
-from the minimap button or from the addon compartment. Under General > Appearance you choose the theme (Midnight,
+All settings are in the options window of BeautifulRestedXP. Open them with `/brxp`, with a right-click on the cog in
+the guide header, from the minimap button or from the addon compartment. Under General > Appearance you choose the theme (Midnight,
 Frost, Light, Parchment ...), the font and the accent colour; the theme editor makes your own.
 
 | Command | Effect |
 |---|---|
 | `/brxp` | open the options |
-| `/brxp lock` / `unlock` | lock or unlock the arrow for dragging |
+| `/bnav` | open the options of the arrow |
+| `/bnav list` | open the target list |
+| `/bnav lock` / `unlock` | lock or unlock the arrow for dragging |
+| `/bnav debug` | print what the arrow shows and why, for bug reports |
 | `/brxp probe` | print diagnostic information for bug reports |
-| `/brxp spf` | show whether the Journey and compass skin found ShortestPathForever's frames |
+| `/bnav spf` | show whether the Journey and compass skin found ShortestPathForever's frames |
 
 "Restyle RestedXP" off gives you RestedXP's own look back; "Reset to defaults" restores every value the skin
 changed in RestedXP and ShortestPathForever.
 
 ## Installation
 
-Install from CurseForge, or copy the folders `BeautifulRestedXP`, `BeautifulRestedXP_Skin` and `EUI_RestedXP_Skin` (settings transfer) into
+Install from CurseForge, or copy the folders `BeautifulRestedXP`, `BeautifulRestedXP_Skin`, `BeautifulRestedXP_Navigation` and
+`EUI_RestedXP_Skin` (settings transfer) into
 `World of Warcraft/_forever_/Interface/AddOns/` (the folder names must stay exactly as they are).
 
 ## Support
@@ -103,4 +108,4 @@ output of `/brxp probe` and the full Lua error text.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). RestedXP, EllesmereUI and ShortestPathForever belong to their respective authors.
+MIT, see [LICENSE](LICENSE). RestedXP, EllesmereUI, ShortestPathForever and PathLab belong to their respective authors.

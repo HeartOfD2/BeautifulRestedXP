@@ -6,10 +6,12 @@ ns.PACKAGE = {
     db = "BeautifulRestedXPDB",
     slash = { "/beautifulrestedxp" },
     color = "0cd29d",
-    pluginLabel = "RestedXP",
     defaultTheme = "midnight",
     packs = {
         { key = "RestedXP", addon = "BeautifulRestedXP_Skin", title = "RestedXP", requires = "RXPGuides",
+          imports = { addon = "EUI_RestedXP_Skin", db = "EUIRestedXPSkinDB" } },
+        { key = "Navigation", addon = "BeautifulRestedXP_Navigation", title = "Navigation",
+          requiresAny = { "RXPGuides", "ShortestPathForever", "Pathlab" },
           imports = { addon = "EUI_RestedXP_Skin", db = "EUIRestedXPSkinDB" } },
     },
     legacyPack = nil,

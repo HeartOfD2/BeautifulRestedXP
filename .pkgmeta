@@ -2,6 +2,7 @@ package-as: BeautifulRestedXP
 
 move-folders:
   BeautifulRestedXP/BeautifulRestedXP_Skin: BeautifulRestedXP_Skin
+  BeautifulRestedXP/BeautifulRestedXP_Navigation: BeautifulRestedXP_Navigation
   BeautifulRestedXP/EUI_RestedXP_Skin: EUI_RestedXP_Skin
 
 ignore:
@@ -19,4 +20,9 @@ required-dependencies:
 
 optional-dependencies:
   - shortest-path-forever
+  - pathlab
+  - waypointui
+  - gearquest-forever
+  - dungeonjournal
+  - blackthornes-tradeskills
   - ellesmereui
