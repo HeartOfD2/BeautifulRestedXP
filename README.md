@@ -3,7 +3,7 @@
 <p align="center"><img src="docs/logo.png" alt="BeautifulRestedXP logo" width="160"></p>
 
 A skin for **World of Warcraft: Forever** (formerly *EUI RestedXP Skin*). It gives the RestedXP guide window a
-modern, flat look and adds an arrow that always points at the next waypoint, along the route planned by
+modern, flat look. On request it also brings an arrow that always points at the next waypoint, along the route planned by
 ShortestPathForever or PathLab. It brings its
 own options window, themes, fonts and accent colours; with EllesmereUI it can follow EllesmereUI's accent colour and
 font live.
@@ -62,7 +62,7 @@ Without ShortestPathForever and PathLab the arrow points in a straight line to t
   fonts from EllesmereUI or the game.
 - **Item and target boxes** are pinned to an edge of the window. Drag a box to move it along the edge or to another
   edge; an accent line shows where it will dock. They stay usable in combat.
-- **Navigation arrow** in four styles with distance, ETA and target name; states for travelling, transport
+- **Navigation arrow** (off by default, `/bnav setup` switches it on) in four styles with distance, ETA and target name; states for travelling, transport
   (flight path, boat, zeppelin, lift, tram, portal, teleport) and arrival.
 - **ShortestPathForever's Journey and compass** in the EllesmereUI look: the Journey section of the objective
   tracker matches the EllesmereUI quest tracker (accent header with a thin line, its fonts and colours, a dark
@@ -70,8 +70,8 @@ Without ShortestPathForever and PathLab the arrow points in a straight line to t
   walking marks, the EllesmereUI font and the window colour behind the band.
 - **Target list** under the arrow: every place of the guide's step, your tracked quests and the targets of other addons,
   each with its distance. A click makes one lead, "Automatic" gives the lead back to the guide.
-- **Target switch:** one button, Shift-click on the arrow, key bindings or `/bnav target` go back and forth between the
-  guide's target and your own.
+- **Target switch:** one button, key bindings or `/bnav target` go back and forth between the guide's target and your own.
+  Shift-left-click on the arrow goes round all targets of the list; its tooltip names the next one.
 - **Thirteen themes** with a gallery and a theme editor for your own themes (live contrast check, export and import).
 - Optional: hide the window in combat and/or in instances, block RestedXP's guide window v2.
 - English and German.
@@ -86,6 +86,7 @@ Frost, Light, Parchment ...), the font and the accent colour; the theme editor m
 |---|---|
 | `/brxp` | open the options |
 | `/bnav` | open the options of the arrow |
+| `/bnav setup` | skins only, or the navigation arrow too |
 | `/bnav list` | open the target list |
 | `/bnav lock` / `unlock` | lock or unlock the arrow for dragging |
 | `/bnav debug` | print what the arrow shows and why, for bug reports |

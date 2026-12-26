@@ -1,5 +1,19 @@
 # Changelog — BeautifulRestedXP (formerly EUI RestedXP Skin)
 
+## 0.13.0 (2026-12-26)
+
+- **Skin only is the new default.** Our arrow, the target list and the marker in the world are now an option, and off after
+  this update. A small window asks once after login whether you want them; look and place of your arrow are kept. Later:
+  Navigation > Targets & route, or `/bnav setup`.
+- RestedXP's own arrow in our look: shape, accent colour and font (can be switched off).
+- With the navigation on, RestedXP's arrow comes back whenever ours has no target, so you are never left without one.
+- The arrow no longer gets lost on steps whose map the game cannot convert, or on PathLab points without a place.
+- The target list button is invisible until you point at it.
+- Shift-left-click on the arrow goes round all targets: guide, tracked quests, the places of your other addons and your own
+  target. Point at the arrow to see which one is next.
+- EllesmereUI's Unlock Mode now shows RestedXP's windows too, so you can place them there: guide window, arrow and, when they
+  are not docked to the guide window, the item, target and group windows.
+
 ## 0.12.0 (2026-12-24)
 
 **Merry Christmas, and thank you for using BeautifulRestedXP!** Have a wonderful holiday season and happy adventures in
